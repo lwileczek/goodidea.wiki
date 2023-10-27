@@ -1,10 +1,10 @@
 The planned features, somewhat in order
 
 ## Phase I
- - [ ] Create a Task
-    - [ ] List current request
-    - [ ] Score Requests
-    - [ ] Create New Requests
+ - [x] Create a Task
+    - [x] List current request
+    - [x] Score Requests
+    - [x] Create New Requests
  - [ ] Order requests based on their score
  - [ ] Prevent a user from voting more than once by using cookies
  - [ ] Basic Styling
