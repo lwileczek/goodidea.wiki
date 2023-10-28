@@ -20,6 +20,8 @@ The planned features, somewhat in order
 ### Phase III
  - [ ] Tags, add tags to requests to mark them as related
  - [ ] Search, be able to search for a request by name and/or with a tag
+    - [x] By name
+    - [ ] Tag
 
 ### Phase IV
  - [ ] Upload images
