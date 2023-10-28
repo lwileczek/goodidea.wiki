@@ -6,12 +6,14 @@ The planned features, somewhat in order
     - [x] Score Requests
     - [x] Create New Requests
  - [ ] Order requests based on their score
+  - [x] On Page Load
+  - [ ] Sort Feature
  - [ ] Prevent a user from voting more than once by using cookies
- - [ ] Basic Styling
+ - [x] Basic Styling
 
 ### Phase II
- - [ ] Add Comments onto tasks
- - [ ] Tasks can have their own page where you can see more details on them, like comments, time created, etc
+ - [x] Add Comments onto tasks
+ - [x] Tasks can have their own page where you can see more details on them, like comments, time created, etc
  - [ ] Close, mark Finish, delete a Task
  - [ ] Styling and links work or at least make some sense
 
