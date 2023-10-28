@@ -22,5 +22,7 @@ The planned features, somewhat in order
  - [ ] Search, be able to search for a request by name and/or with a tag
 
 ### Phase IV
+ - [ ] Upload images
  - [ ] A user can login, and they are the only ones able to delete tasks or mark requests finished
  - [ ] Create a default user upon creation
+ - [ ] Pagination of tasks
