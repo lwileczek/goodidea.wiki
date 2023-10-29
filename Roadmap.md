@@ -8,17 +8,18 @@ The planned features, somewhat in order
  - [ ] Order requests based on their score
   - [x] On Page Load
   - [ ] Sort Feature
- - [ ] Prevent a user from voting more than once by using cookies
+ - [x] Prevent a visitor from voting more than once by using cookies
  - [x] Basic Styling
 
 ### Phase II
  - [x] Add Comments onto tasks
  - [x] Tasks can have their own page where you can see more details on them, like comments, time created, etc
  - [ ] Close, mark Finish, delete a Task
- - [ ] Styling and links work or at least make some sense
+ - [x] Styling and links work or at least make some sense
 
 ### Phase III
  - [ ] Tags, add tags to requests to mark them as related
+ - [ ] Add a section to encourage visitors to post related links
  - [ ] Search, be able to search for a request by name and/or with a tag
     - [x] By name
     - [ ] Tag
@@ -26,7 +27,7 @@ The planned features, somewhat in order
 ### Phase IV
  - [ ] Upload images
  - [ ] A user can login, and they are the only ones able to delete tasks or mark requests finished
- - [ ] Create a default user upon creation
+ - [x] Create a default user upon creation
  - [ ] Pagination of tasks
 
 
