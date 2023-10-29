@@ -28,3 +28,6 @@ The planned features, somewhat in order
  - [ ] A user can login, and they are the only ones able to delete tasks or mark requests finished
  - [ ] Create a default user upon creation
  - [ ] Pagination of tasks
+
+
+Maybe use the CLI to build tailwind [example](https://stackoverflow.com/questions/70716940/using-tailwind-css-with-esbuild-the-process)
