@@ -5,9 +5,7 @@ The planned features, somewhat in order
     - [x] List current request
     - [x] Score Requests
     - [x] Create New Requests
- - [ ] Order requests based on their score
-   - [x] On Page Load
-   - [ ] Sort Feature
+ - [x] Order requests based on their score 
  - [x] Prevent a visitor from voting more than once by using cookies
  - [x] Basic Styling
 
@@ -15,7 +13,7 @@ The planned features, somewhat in order
  - [x] Add Comments onto tasks
  - [x] Tasks can have their own page where you can see more details on them, like comments, time created, etc
  - [x] Styling and links work or at least make some sense
- - [ ] When a new task is added or appears from search, check cookies to see if it was voted on previously
+ - [x] When a new task is added or appears from search, check cookies to see if it was voted on previously
 
 ### Phase III
  - [ ] Close, mark Finish, delete a Task
@@ -42,3 +40,6 @@ The planned features, somewhat in order
  - [ ] Mobile Friends, 
     - [ ] use CSS Grid to change from columns to rows when screen gets too narrow
     - [ ] By default "add a task" should be hidden with button to open section
+
+### Phase VI
+ - [ ] Default to local storage for images but enable the ability to configure object storage
