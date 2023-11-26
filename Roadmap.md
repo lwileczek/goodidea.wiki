@@ -25,7 +25,7 @@ The planned features, somewhat in order
     - [ ] Tag
 
 ### Phase IV
- - [ ] Upload images
+ - [x] Upload images
  - [ ] A user can login
  - [ ] Logged In users can: 
     - [ ] delete tasks 
