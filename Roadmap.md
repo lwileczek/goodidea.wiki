@@ -16,7 +16,8 @@ The planned features, somewhat in order
  - [x] When a new task is added or appears from search, check cookies to see if it was voted on previously
 
 ### Phase III
- - [ ] Close, mark Finish, delete a Task
+ - [x] Mark Complete
+ - [ ] Close, delete a Task
  - [ ] Right after a comment is posted or task created, show an edit button. Doesn't appear after page refresh
  - [ ] Tags, add tags to requests to mark them as related
  - [ ] Add a section to encourage visitors to post related links
